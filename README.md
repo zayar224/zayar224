@@ -29,6 +29,6 @@ If my projects help you, please consider supporting me 🙏
 ---
 
 ### 📬 Connect With Me
-- GitHub: [github.com/zayarmhtet](https://github.com/zayarmhtet)
+- GitHub: [github.com/zayar224](https://github.com/zayar224)
 - YouTube: Coming soon 🎥 (React & Three.js tutorials)
 - Email: zayarminhtet197@gmail.com
