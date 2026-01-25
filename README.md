@@ -1,6 +1,6 @@
 # Hi, I’m Zayar 👋  
 
-🚀 **Full-stack Developer | React + Node.js + MySQL + Docker**
+🚀 **Full-stack Developer | React + Next.js + Node.js + MySQL + Docker**
 
 I love building:
 - ⚡ Modern web apps using **React + Express**
@@ -14,6 +14,7 @@ I love building:
 
 💻 Frontend: React, Vite, Tailwind CSS, Three.js  
 ⚙️ Backend: Express.js, Node.js, JWT Auth  
+👽 Full-Stack: Next.js
 🗄️ Database: MySQL, MongoDB  
 📦 DevOps: Docker, Nginx, VPS Deployment  
 
